@@ -1,6 +1,7 @@
 # Локаторы для сценария входа (Login) — IlCarro
 
 URL: https://netlify.app
+https://icarro-v1.netlify.app
 
 | Шаг | Название элемента | Стратегия поиска | Значение локатора |
 | :--- | :--- | :--- | :--- |
@@ -9,3 +10,6 @@ URL: https://netlify.app
 | 3 | Поле ввода **Password** | `By.ID` / `By.CSS_SELECTOR` | `password` или `input#password` |
 | 4 | Кнопка подтверждения **Y'alla!** | `By.XPATH` / `By.CSS_SELECTOR` | `//button[@type='submit']` или `button[type='submit']` |
 | 5 | Кнопка **Ok** в модальном окне / ссылка **Logout** | `By.XPATH` | `//button[text()='Ok']` или `//a[contains(@href, '/logout')]` |
+
+проверка локаторов:
+в DevTools - Elements через поиск выполнить проверку локаторов
