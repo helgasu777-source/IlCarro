@@ -3,13 +3,32 @@
 URL: https://netlify.app
 https://icarro-v1.netlify.app
 
-| Шаг | Название элемента | Стратегия поиска | Значение локатора |
-| :--- | :--- | :--- | :--- |
-| 1 | Кнопка/ссылка **Log in** в верхнем меню | `By.XPATH` / `By.CSS_SELECTOR` | `//a[contains(@href, '/login')]` или `a[href*='login']` |
-| 2 | Поле ввода **Email** | `By.ID` / `By.CSS_SELECTOR` | `email` или `input#email` |
-| 3 | Поле ввода **Password** | `By.ID` / `By.CSS_SELECTOR` | `password` или `input#password` |
-| 4 | Кнопка подтверждения **Y'alla!** | `By.XPATH` / `By.CSS_SELECTOR` | `//button[@type='submit']` или `button[type='submit']` |
-| 5 | Кнопка **Ok** в модальном окне / ссылка **Logout** | `By.XPATH` | `//button[text()='Ok']` или `//a[contains(@href, '/logout')]` |
+Локаторы для сценария входа (Login) — IlCarro
+
+
+Шаг	Название элемента	Стратегия поиска (By)	Значение локатора	Альтернативный локатор
+1	Кнопка/ссылка Log in в верхнем меню	By.CSS_SELECTOR	a[href='/login']	By.XPATH: //a[@href='/login']
+2	Поле ввода Email	By.NAME	username	By.CSS_SELECTOR: input[name='username']
+3	Поле ввода Password	By.NAME	password	By.CSS_SELECTOR: input[name='password']
+4	Кнопка отправки формы Y’alla!	By.CSS_SELECTOR	button[type='submit']	By.XPATH: //button[@type='submit']
+5	Заголовок окна успеха You are logged in success	By.XPATH	//h3[text()='You are logged in success']	By.TAG_NAME: h3
+6	Кнопка OK в диалоговом окне	By.XPATH	//a[text()='OK']	By.CSS_SELECTOR: a.btn--primary[href='/search']
+7	Кнопка Log out в верхнем меню (проверка входа)	By.XPATH	//button[text()='Log out']	By.CSS_SELECTOR: button.navigation-link
+
+
 
 проверка локаторов:
 в DevTools - Elements через поиск выполнить проверку локаторов
+
+
+# список элементов страницы сценария Log in
+
+login - <a class="navigation-link active" href="/login" aria-current="page">Log in</a>
+email - <input name="username" type="email" autocomplete="username" value="student1@gmail.com">
+password - <input name="password" type="password" autocomplete="current-password" value="Q1w2e3r4t5*">
+Yalla button - <button class="btn btn--primary" type="submit">Y’alla!</button>
+
+diolog window - <h3 style="margin-top: 0px;">You are logged in success</h3>
+button -  <a class="btn btn--primary" href="/search">OK</a>
+
+log out - <button class="navigation-link linklike" type="button">Log out</button>
