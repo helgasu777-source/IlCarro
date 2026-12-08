@@ -1,7 +1,7 @@
 # Локаторы для сценария входа (Login) — IlCarro
 
 URL: https://netlify.app
-https://icarro-v1.netlify.app
+redirect URL: https://icarro-v1.netlify.app
 
 # Локаторы для сценария входа (Login) — IlCarro
 
