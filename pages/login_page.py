@@ -47,7 +47,7 @@ class LoginPage(BasePage):
 
     def is_logged_in(self):
         try:
-            WebDriverWait(self.driver, 5).until(
+            WebDriverWait(self.driver, 10).until(
                 expected_conditions.visibility_of_element_located(self.SIGN_OUT_BTN)
             )
             return True

@@ -1,5 +1,3 @@
-from urllib3.contrib.emscripten.fetch import SUCCESS_EOF
-
 from pages.login_page import LoginPage
 
 VALID_EMAIL = "student1@gmail.com"

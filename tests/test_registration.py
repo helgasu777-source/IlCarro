@@ -1,3 +1,5 @@
+#----------------НЕ РЕАЛИЗОВАН ДО КОНЦА!!!!!
+
 from pages.login_page import LoginPage
 
 VALID_NAME = "Student"
