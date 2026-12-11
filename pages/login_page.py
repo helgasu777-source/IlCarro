@@ -1,4 +1,6 @@
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support import expected_conditions
+from selenium.webdriver.support.wait import WebDriverWait
 
 from pages.base_page import BasePage
 
@@ -29,6 +31,12 @@ class LoginPage(BasePage):
 
     def submit_login(self):
         self.click(self.LOGIN_BTN)
+
+    def click_ok_success_message(self):
+        self.click(self.SUCCESS_MESSAGE)
+
+    def submit_ok(self):
+        self.click(self.SUCCESS_BTN)
 
     # def is_logged(self):
     #     try:

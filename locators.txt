@@ -32,3 +32,4 @@ diolog window - <h3 style="margin-top: 0px;">You are logged in success</h3>
 button -  <a class="btn btn--primary" href="/search">OK</a>
 
 log out - <button class="navigation-link linklike" type="button">Log out</button>
+CHECK_BOX = (By.CSS_SELECTOR, "label[for='terms-of-use']")
